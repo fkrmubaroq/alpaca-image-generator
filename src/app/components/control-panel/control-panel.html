@@ -1,0 +1,16 @@
+<h2 class="font-extrabold mb-3">ACCESSORIZE THE ALPACA'S</h2>
+<div class="w-full flex gap-3 flex-wrap">
+    @for(options of data | keyvalue; track options.key) {
+    <ui-button [active]="selectedAccessory === options.key"  variant="outline-blue"
+        (onClick)="this.handleClickItem(options.key)" [className]="'capitalize px-9 py-2'" [class.opacity-50]="selectedAccessory !== options.key">
+        {{ options.key }}
+    </ui-button>
+    }
+</div>
+
+<h2 class="font-extrabold mt-6 mb-3">STYLE</h2>
+<div class="w-full flex gap-3 flex-wrap">
+    @for(option of data[selectedAccessory]; track option) {
+    <ui-button className="capitalize px-9 py-2" variant="outline-blue">{{ option }}</ui-button>
+    }
+</div>

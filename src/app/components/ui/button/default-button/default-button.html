@@ -1,0 +1,8 @@
+<button [ngClass]="{
+    'bg-gray-500': variant === 'default',
+    'border border-blue-900 rounded-full hover:bg-blue-900 hover:text-white text-blue-900 font-semibold': variant === 'outline-blue',
+    'bg-blue-900 text-white': active && variant === 'outline-blue',
+}" class="cursor-pointer" [class]="className" (click)="handleClick()"
+>
+    <ng-content />
+</button>

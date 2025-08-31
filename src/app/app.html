@@ -1,0 +1,9 @@
+<main class="max-w-[800px] mx-auto bg-gray-100 p-10 rounded-md ">
+  <header>
+    <h1 class="text-4xl font-bold tracking-widest">ALPACA GENERATOR</h1>
+  </header>
+  <section class="flex gap-x-15 mt-3 w-full">
+    <app-alpaca-preview class="w-[40%] shrink-0" />
+    <control-panel class="w-[60%] shrink-0" [data]="styleOptions" [selectedAccessory]="selectedAccessory()" (onClickItem)="handleClickItem($event)"/>
+  </section>
+</main>
